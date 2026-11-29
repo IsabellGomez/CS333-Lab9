@@ -95,6 +95,8 @@ Save. You should see only the form.
 
 Question 2: what did you see with `true`? With `false`? Why does `renderCondition()` need curly braces around it in `App`?
 
+--When isLoggedIn was true, the page showed Hello. When it was false, the login form appeared. The curly braces around renderCondition() let React run the JavaScript function inside the JSX.
+
 Commit: `Part 2: if/else`
 
 ---
