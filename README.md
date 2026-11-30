@@ -264,7 +264,12 @@ Click Login, then Log out, a few times. Watch the Console.
 
 Question 6: what does the Console print each time you click? Why does "App drew the page" show up again after every click? (You'll probably see each one twice. Same as Lab 8: that's React double-checking your code while you develop.)
 
+--The Console prints when Login or Log out is clicked and shows the current isLoggedIn value. "App drew the page" appears again because changing state makes React redraw the page. It shows twice because React double-checks the code during development.
+
 Question 7: the state lives in `App`, but the Login button is in `Login`. How does clicking the button in `Login` change `isLoggedIn` in `App`? (Follow `handleLogin` from `App` to the button.)
+
+--App passes handleLogin to Login through the onLogin prop. When the button is clicked, it calls handleLogin, which uses setIsLoggedIn(true) to update the state in App.
+
 
 Commit: `Part 5: useState`
 
