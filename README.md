@@ -371,7 +371,11 @@ TODO: click Login with the Username box empty, then type a name and click Login 
 
 Question 8: what happens with the box empty? With a name? Which line stops the empty one from logging in?
 
+-- When the username is empty, an error message appears and it does not log in. When I enter a name, it logs in and displays Hello with my username. The return statement inside the if statement stops the login from continuing.
+
 Question 9: `Login` has its own `username`, and `App` has its own `username`. How does the name get from one to the other?
+
+-- Login sends the username to App through props.onLogin(username). App receives it as the name parameter in handleLogin and saves it using setUsername(name).
 
 Your whole `App.jsx` should look like this now (with your own console.logs if you added more):
 

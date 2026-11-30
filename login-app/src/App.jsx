@@ -6,12 +6,14 @@ const hour = new Date().getHours();
 console.log("The hour is", hour);
 function App() {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const [username, setUsername] = useState("");
   console.log("App drew the page, isLoggedIn is", isLoggedIn);
 
-  function handleLogin() {
-    console.log("Login clicked");
-    setIsLoggedIn(true);
-  }
+ function handleLogin(name) {
+  console.log("Login clicked");
+  setUsername(name);
+  setIsLoggedIn(true);
+}
 
   function handleLogout() {
     console.log("Log out clicked");
@@ -22,7 +24,7 @@ function App() {
     <div className="App">
       {isLoggedIn ? (
         <div>
-          <h1>Hello</h1>
+          <h1>Hello, {username}!</h1>
           <button onClick={handleLogout}>Log out</button>
         </div>
       ) : (
