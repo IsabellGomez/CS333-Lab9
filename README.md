@@ -175,6 +175,8 @@ The page should look the same. TODO: flip `isLoggedIn` to `true` and back to `fa
 
 Question 4: read `{isLoggedIn ? <h1>Hello</h1> : <Login />}` out loud in plain English. What does it say?
 
+If isLoggedIn is true, show Hello. If it is false, show the Login form.
+
 10. `&&`. Sometimes you want to show something or nothing at all. Above `function App() {` (not inside it), add:
 
 ```jsx
@@ -191,6 +193,8 @@ and under the `{isLoggedIn ? ... }` line, add:
 TODO: look at the hour in the Console. Change `17` to a number that makes the message show up now, then one that makes it go away.
 
 Question 5: when does the `<p>` show up, and when does nothing show up? Why is `&&` handier than a ternary here?
+
+--The paragraph shows when the hour is 17 or higher. If the hour is lower, nothing shows. The && is useful because it shows something only when a condition is true without needing an else.
 
 Commit: `Part 4: ternary and &&`
 
